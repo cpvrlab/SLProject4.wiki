@@ -1,5 +1,5 @@
 **Welcome to the SLProject wiki!**
-* [SLProject Version History](https://github.com/cpvrlab/SLProject/wiki/Version-History)
+* [SLProject Version History](https://github.com/cpvrlab/SLProject4/wiki/Version-History)
 * [How to get SLProject](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject)
 * [SLProject Features](https://github.com/cpvrlab/SLProject/wiki/SLProject-Features)
 * [SLProject Folder Structure](https://github.com/cpvrlab/SLProject/wiki/Folder-Structure)
