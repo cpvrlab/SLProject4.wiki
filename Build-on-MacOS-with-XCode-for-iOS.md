@@ -1,4 +1,4 @@
-* [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
+* [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject4/wiki/How-to-clone-SLProject) into a directory of your choice
 * For the setup with automatic app signing to enable app installation on your device:
   * You need an iPhone or an iPad
   * You need an apple id and a free apple developer account
