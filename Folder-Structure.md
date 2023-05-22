@@ -26,14 +26,14 @@ Only the main folders and files are shown here:
   * **prebuild_scripts**: Script for building the prebuilt libraries.
   * **prebuilt**: Downloaded and prebuilt libraries such as OpenCV.
   * **utils**: External libraries used in the utils library module.
-* **modules:** The library module, each with its own CMakeLists.txt file:
+* **modules:** The library modules, each with its own CMakeLists.txt file:
   * **math**: A math helper library
   * **sens**: A sensor library
   * **utils**: A utility library
   * **wai**: The Where Am I (SLAM) library
+  * **cv**: A wrapper around OpenCV functions
   * **sl**: The SLProject scenegraph library:
     * **source**: Folder with all SLProject header and source files.
-      * **cv**: All classes that use OpenCV
       * **gl**: All classes that use OpenGL
       * **input**: All input related classes
       * **mesh**: All SLMesh inherited classes
