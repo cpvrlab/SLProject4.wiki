@@ -10,7 +10,7 @@
 * [Build on Raspbian Linux](https://github.com/cpvrlab/SLProject4/wiki/Build-on-Raspbian-Linux)
 * [Build on MacOS with XCode for MacOS](https://github.com/cpvrlab/SLProject4/wiki/Build-on-MacOS-with-XCode-for-MacOS)
 * [Build on MacOS with XCode for iOS](https://github.com/cpvrlab/SLProject4/wiki/Build-on-MacOS-with-XCode-for-iOS)
-* [Build for the web with Emscripten](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten)
+* [Build for the Web with Emscripten](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten)
 * [Minimal OpenGL Apps](https://github.com/cpvrlab/SLProject4/wiki/Minimal-OpenGL-Apps)
 * [Minimal OpenCV Apps](https://github.com/cpvrlab/SLProject4/wiki/Minimal-OpenCV-Apps)
 * [How to contribute](https://github.com/cpvrlab/SLProject4/wiki/How-to-contribute)
