@@ -1,3 +1,10 @@
+**Version 4.000**, 02-Jun-2023:
+* **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the old URL.
+* **New: WebAssembly Build:** Todo.
+* **New: MediaPipe Integration:** Todo.
+
+***
+
 **Version 3.300**, 06-Jul-2022:
   * **New: Particle Systems:** The [SLParticleSystem](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_particle_system.html) class is a mesh in which the vertices are drawn as points. An OpenGL transform feedback buffer is used to update the particle positions on the GPU and a geometry shader is used the create two triangles per particle vertex and orient them as a billboard to the viewer. Geometry shaders are only supported under OpenGL  >= 4.0 and OpenGL ES >= 3.2. This is the case on most desktop systems and on Android SDK > 24 but not on iOS which has only OpenGL ES 3.0. See the app-Demo-SLProject under File > Load Test Scene > Particle Systems for various demo scenes: 
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-Particles.png)
