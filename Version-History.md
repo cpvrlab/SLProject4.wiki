@@ -1,6 +1,6 @@
 **Version 4.000**, 02-Jun-2023:
-* **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the old URL.
-* **New: WebAssembly Build:** Todo.
+* **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the [old URL](https://github.com/cpvrlab/SLProject).
+* **New: Emscripten Build:** Thanks to our gifted apprentice, we can now build SLProject with the emscripten toolchain for WebAssembly and run it in browsers that support this platform. At the moment these are Google Chrome and Firefox.
 * **New: MediaPipe Integration:** Todo.
 
 ***
