@@ -9,9 +9,9 @@ Only the main folders and files are shown here:
   * **app_demo_slproject**: SLProject demo app for GLFW desktop, iOS and Android OS.
     * **android**: Project files for Android Studio
     * **glfw**: Project files for GLFW windows for any desktop OS.
-    * **ios**: Project files for iOS devices built in Apple XCode.
+    * **ios**: Project files for iOS devices built-in Apple XCode.
   * **exercises**: Folder with minimal OpenGL and OpenCV exercises.
-* **cmake**: Various cmake scripts included in the various CMakeLists files.
+* **cmake**: Various cmake scripts are included in the various CMakeLists files.
 * **data**: Folder with assets loaded at runtime
   * **calibrations**: Folder with video calibration and tracking marker files
   * **images**: Folder with texture and font images
@@ -19,8 +19,10 @@ Only the main folders and files are shown here:
   * **opencv**: Folder for OpenCV data
   * **shaders**: Folder with the static GLSL shader files that are not generated.
   * **videos**: Folder with all videos from the video examples
+* **docs**: Folder with all files needed for the Doxygen-generated documentation.
+  * See [live examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
 * **externals**:
-  * **eigen**: A header only linear algebra library.
+  * **eigen**: A header-only linear algebra library.
   * **lib-optix**: Nvidia Optix library for accelerated ray tracing on Windows.
   * **libiigl**: An easy to use C++ geometry processing library used in SLMesh.
   * **prebuild_scripts**: Script for building the prebuilt libraries.
@@ -38,7 +40,7 @@ Only the main folders and files are shown here:
       * **input**: All input related classes
       * **mesh**: All SLMesh inherited classes
       * **node**: All SLNode inherited classes
-      * **optix**: All classes for realtime ray tracing with optix
+      * **optix**: All classes for real-time ray tracing with Optix
       * **ray**: All ray tracing classes
 * **scripts**: Some additional shell scripts.
 * **CMakeLists.txt**: Top-level CMake project definition file.
