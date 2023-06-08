@@ -1,9 +1,11 @@
-**Clone the GIT Repo SLProject_doc**
-* Clone GIT Repo **SLProject_doc** into the SLProject folder
-* Rename the folder into **_doc**
+**Automatic Generation**
+* The documentation gets automatically generated with GitHub workflows and pushed to external servers. 
+* You can access it at: https://pallas.ti.bfh.ch/slproject/docs/index.html
+* The code documentation gets generated with the Doxygen tool.
+* All files needed for the generation are in the folder docs.
  
 **Download Doxygen and the Graphviz tool**
-* Doxygen is a tool that can generate an HTML documentation from the source code.
+* Doxygen is a tool that can generate HTML documentation from the source code.
 * You can download it for free at: https://doxygen.nl/
 * Install Doxygen with default options.
 * For the graphics inside the documentation Doxygen uses the Graphviz tool.
@@ -11,7 +13,7 @@
 * Install the Graphviz tool with the default options.
 * On macOS you can install both tools with `brew install graphviz`
 
-**Generate the HTML-Documentation**
+**Generate the HTML Documentation**
 * Open the Doxygen.exe (or .app on MacOS) 
  * Over the menu File > Open ... open the file `Doxyfile` in the folder **_doc**.
  * Under the tab Wizard > Project adapt the `Project version or id`
