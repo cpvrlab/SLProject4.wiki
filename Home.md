@@ -23,4 +23,4 @@
 [![Build Windows](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml)
 [![Build MacOS](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-macos.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-macos.yml)
 [![Build Emscripten](https://github.com/cpvrlab/SLProject4/actions/workflows/build-wasm-emscripten.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-wasm-emscripten.yml)
-[![Build Online Docs](https://github.com/cpvrlab/SLProject4/actions/workflows/build-publish-docs.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-publish-docs.yml)
+[![Build Online Docs](https://github.com/cpvrlab/SLProject4/actions/workflows/publish-docs.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/publish-docs.yml)
