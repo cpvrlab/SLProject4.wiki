@@ -2,6 +2,10 @@
 * **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the [old URL](https://github.com/cpvrlab/SLProject).
 * **New: Emscripten Build:** We can now build SLProject with the [emscripten toolchain](https://emscripten.org/) for WebAssembly and run it in browsers that support this platform. At the moment these are Google Chrome, Firefox, and MS Edge. See [live examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
 * **New: MediaPipe Integration:** For desktop OS as well as on Android we integrated [Google's MediaPipe framework](https://developers.google.com/mediapipe).
+* **New CI/CD Pipeline** with GitHub workflows for the following pipeline: [![Build Windows](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml)
+[![Build MacOS](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-macos.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-macos.yml)
+[![Build Emscripten](https://github.com/cpvrlab/SLProject4/actions/workflows/build-wasm-emscripten.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-wasm-emscripten.yml)
+[![Build Online Docs](https://github.com/cpvrlab/SLProject4/actions/workflows/publish-docs.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/publish-docs.yml)
 
 ***
 
