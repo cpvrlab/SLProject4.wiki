@@ -1,7 +1,6 @@
 **Welcome to the SLProject4 wiki!**
 * [SLProject Version History](https://github.com/cpvrlab/SLProject4/wiki/Version-History)
 * [How to get SLProject](https://github.com/cpvrlab/SLProject4/wiki/How-to-clone-SLProject)
-* [Online Demos](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html)
 * [SLProject Features](https://github.com/cpvrlab/SLProject4/wiki/SLProject-Features)
 * [SLProject Folder Structure](https://github.com/cpvrlab/SLProject4/wiki/Folder-Structure)
 * [Build on Windows with Visual Studio](https://github.com/cpvrlab/SLProject4/wiki/Build-on-Windows-with-VisualStudio)
@@ -18,6 +17,7 @@
 * [How to generate the documentation](https://github.com/cpvrlab/SLProject4/wiki/How-to-Generate-the-Documentation)
 * [Coding Style for Contributors](https://github.com/cpvrlab/SLProject4/wiki/SLProject-Coding-Style)
 * [Online Documentation](https://pallas.ti.bfh.ch/slproject/docs/index.html)
+* [Online Demos](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html)
 * [Data Protection Declaration for SLProject Demo App](https://github.com/cpvrlab/SLProject4/wiki/SLProject-Demo-App:-Data-Protection-Declaration)
 
 [![Build Windows](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml)
