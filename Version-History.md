@@ -1,6 +1,6 @@
 **Version 4.000**, 02-Jun-2023:
 * **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the [old URL](https://github.com/cpvrlab/SLProject).
-* **New: Emscripten Build:** We can now build SLProject with the [emscripten toolchain](https://emscripten.org/) for WebAssembly and run it in browsers that support this platform. At the moment these are Google Chrome, Firefox, and MS Edge. See [live examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
+* **New: Emscripten Build:** We can now build SLProject with the [emscripten toolchain](https://emscripten.org/) for WebAssembly and run it in browsers that support this platform. At the moment these are Google Chrome, Firefox, and MS Edge. See our [online examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
 * **New: MediaPipe Integration:** For desktop OS as well as on Android we integrated [Google's MediaPipe framework](https://developers.google.com/mediapipe):
 ![AppDemoHandTracking](https://pallas.ti.bfh.ch/slproject/images/appDemo-Mediapipe-HandTracking.jpg)
 * **New Online Documentation** with [live examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) integrated.
@@ -38,11 +38,11 @@
 ![ShadowMappingLightTypes](http://cpvrlab.github.io/SLProject_doc/images/shadowMappingLightTypes.png)
   * **New node transform edit mode with gizmos** for translation, rotation, and scale correction. See menu Edit.
 ![TransformGizmos_TRS](http://cpvrlab.github.io/SLProject_doc/images/TransformGizmos_TRS.png)
-  * **New cmake project for iOS builds**. All platforms use now cmake a build system.
+  * **New cmake project for iOS builds**. All platforms use now the cmake build system.
   * **Performance improvement** with rendering by the material. See new Benchmark scenes.
   * **New baked ambient occlusion** with secondary UV coordinates in [SLMesh](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_mesh.html). See the next image to the left without ambient occlusion and to the right with ambient occlusion:
 ![Suzanne_withAndWithout_AO](http://cpvrlab.github.io/SLProject_doc/images/Suzanne_withAndWithout_AO.png)
-  * **New automatic shader generation for Blinn-Phong materials** with texture maps, normal maps, ambient occlusion (AO) maps with or without shadow-mapping. See Suzanne Lighting scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for all combinations of texture-, normal-, AO- and shadow-mapping.
+  * **New automatic shader generation for Blinn-Phong materials** with texture maps, normal maps, and ambient occlusion (AO) maps with or without shadow mapping. See Suzanne Lighting scenes and class [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for all combinations of texture-, normal-, AO- and shadow-mapping.
   * **New utilities**: [ZipUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_zip_utils.html), [FtpUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_ftp_utils.html) and [HttpUtils](http://cpvrlab.github.io/SLProject_doc/html/namespace_http_utils.html) for file download.
   * **Video background shader** for augmented reality apps.
   * **New drawing flags: WITH_EDGES and ONLY_EDGES**
@@ -60,19 +60,19 @@
   * **Improved Camera Calibration**: If available, we use now the device information from Android about the focal length to improve the guessed calibration.
   * **New Library structure into subparts**:
     * All classes with SL (SceneLibrary) contain the scenegraph functionality.
-    * All classes with CV (ComputerVision) contain the image processing using OpenCV.
+    * All classes with CV (ComputerVision) contain image processing using OpenCV.
     * A Utils class contains utility functions. 
   * **New File Down- and Upload** in the Utils library.
   * **New Parallel Job Feature** that allows non-OpenGL tasks to run in parallel while a progress bar is visualized.
-  * **New Gamma Correction** for OpenGL, Ray Tracing and Path Tracing.
+  * **New Gamma Correction** for OpenGL, Ray Tracing, and Path Tracing.
   * **Upgraded OpenCV Version 4.1.1** for all platforms except Linux.
   * **Added Bresenham line drawing example** in the _apps/examples_ folder.
 
 **Version 2.30**, 1-NOV-2018:
-  * **New build configuration in CMake**: All project definitions for Visual Studio, Qt Creator, XCode and Android Studio got replaced by IDE independent CMakeLists files. The wiki pages for the various IDEs and platforms got adapted.
+  * **New build configuration in CMake**: All project definitions for Visual Studio, Qt Creator, XCode, and Android Studio got replaced by IDE-independent CMakeLists files. The wiki pages for the various IDEs and platforms got adapted.
   * **No more large submodules for prebuilt libraries**: The prebuilt libraries such as OpenCV get downloaded and installed automatically by the new cmake scripts.
   * **New consistent code format with Clang-Format**: See the [Code-Style wiki page](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style) for detailed information on how to integrate clang-format into various IDEs.  
-  * **New vertex selection mode**: Besides selecting a single object with double-clicking it, you can now also select multiple vertices by rectangle select with CTRL-LMB.
+  * **New vertex selection mode**: Besides selecting a single object by double-clicking it, you can now also select multiple vertices by rectangle selection with CTRL-LMB.
   * **New minimal OpenCV apps**: <br>Many apps are inspired by the OpenCV Tutorials at [LearnOpenCV.com](https://www.learnopencv.com/) from Satja Malick:
     * apps/exercises/[cv02_CalderonFilter](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv02_CalderonFilter/cv02_CalderonFilter.cpp)
     * apps/exercises/[cv06_WarpTriangle](https://github.com/cpvrlab/SLProject/blob/master/apps/exercices/cv06_WarpTriangle/cv06_WarpTriangle.cpp)
@@ -89,13 +89,13 @@
 
   * **New video textures from file**: Videos from a file can be played on textures on any object or background on all platforms incl. iOS and Android.
 
-  * **New XCode Project for MacOS and iOS:**: A new XCode Workspace file with all projects has been added. Besides the demo app for iOS and the MacOS with GLFW you also have all exercise and OpenCV projects in this workspace. On MacOS this is the fastest build and development environment.
+  * **New XCode Project for macOS and iOS:**: A new XCode Workspace file with all projects has been added. Besides the demo app for iOS and MacOS with GLFW, you also have all exercise and OpenCV projects in this workspace. On MacOS this is the fastest build and development environment.
 
-  * **Cleaner separation of the application from library code:**: All scene and UI definition code have been moved into the demo application. For a new application, you just can copy the demo project of your platform and remove the demo stuff that you don't need.
+  * **Cleaner separation of the application from library code:**: All scene and UI definition codes have been moved into the demo application. For a new application, you just can copy the demo project of your platform and remove the demo stuff that you don't need.
 
   * **New mobile device rotation and location events:**: For iOS and Android applications, the rotation from the IMU and the location from GPS are now read and converted to the same interpretation and passed to the framework. See [SLDeviceRotation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_rotation.html) and [SLDeviceLocation](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_device_location.html) for more information. See also the new video scene named *Sensor AR* and the new info dialog with the sensor information.
 
-  * **New camera animation:**: New camera animation have been added for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. See the *Animations* menu under the *Camera* menu.
+  * **New camera animation:**: New camera animation has been added for *Trackball* interaction and for an *IMU rotated* or *IMU rotated and GPS located* camera when used on a mobile device. See the *Animations* menu under the *Camera* menu.
 
   * **Update OpenCV library to version 3.4:** The library with all contribution modules comes prebuilt for all platforms except Linux.
 
@@ -103,26 +103,26 @@
 **Version 2.10**, 2-SEP-2017:
   * **New class for feature tracking**:  
 [SLTrackedFeatures](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_tracked_features.html) implemented by the students Timo Tschanz and Pascal Zingg offers video feature tracking with any feature detectors and descriptors that OpenCV includes. In addition, an enhanced ORB implementation developed by 
-[Raul Mur](https://github.com/raulmur/ORB_SLAM2) is provided and used as default detector/descriptor. This enhancement is especially suitable for the outdoor AR project _Christoffel Tower_ developed at BFH where good feature needs to be spread over the entire video frame. See the demos in _Load Test Scene > Using Video > Track Features_. This will be the base for markerless augmented reality apps in the future. Thanks a lot to the students!
+[Raul Mur](https://github.com/raulmur/ORB_SLAM2) is provided and used as the default detector/descriptor. This enhancement is especially suitable for the outdoor AR project _Christoffel Tower_ developed at BFH where a good feature needs to be spread over the entire video frame. See the demos in _Load Test Scene > Using Video > Track Features_. This will be the base for markerless augmented reality apps in the future. Thanks a lot to the students!
 ![New Feature Tracking](http://cpvrlab.github.io/SLProject_doc/images/Feature-Tracking-Christoffel.png)
-  * **New User Interface** built with the very easy to use [ImGui Library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree-views and much more. The entire UI is built once per frame from scratch in 
+  * **New User Interface** built with the very easy to use [ImGui Library](https://github.com/ocornut/imgui). ImGui renders the UI with OpenGL and offers a very simple interface for many classic UI widgets such as windows, buttons, sliders, tree views, and much more. The entire UI is built once per frame from scratch in 
 [SLDemoGui](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_demo_gui.html). No more slots & signal pain!
 The new UI works on all OS including iOS and Android without changing a single line of code.
 ![New UI with ImGUI](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-GLFW-ImGUI.png)
   * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
 ![Lighted Volume Ray Casting](http://cpvrlab.github.io/SLProject_doc/images/Ray-Cast-Volume-Rendering-Lighted.png)
   * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
-_Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for a modern real-time physically based lighting that will replace the old Phong model. Based on the 
+_Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for modern real-time physically based lighting that will replace the old Phong model. Based on the 
 [PBR Tutorial](https://learnopengl.com/#!PBR/Theory) at [learnopengl.com](https://learnopengl.com/).
 ![New Cook-Torrance Lighting](http://cpvrlab.github.io/SLProject_doc/images/Cook-Torrance-Lighting.png)
  * **Change: No more Qt project maintenance**: All Qt projects (app-Viewer-Qt, app-Demo-Qt) were moved to the _old folder and are not anymore maintained. The use of Qt with SLProject is of course still possible. The maintenance of the UI is far more complicated compared to the ease of use of ImGUI. The SLProject project build files are provided for:
-    * **Qt Creator** (SLProject.pro) on any desctop OS
+    * **Qt Creator** (SLProject.pro) on any desktop OS
     * **Visual Studio** 2015 or newer (SLProject.sln)
     * **XCode** 8.33 or newer (folder app-Demo-iOS)
     * **Android Studio** (folder app-Demo-Android)
 
 **Version 2.00**, 15-FEB-2017:
- * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or a background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under _Load Scene > Using Video > Track Chessboard_ or _Track Aruco_. 
+ * New: **Include of the OpenCV library** for integrated image processing. OpenCV 3.2 for Windows, MacOS, iOS, and Android are included in a submodule. The framework can now process the images from attached live video cameras. This works via OpenCV on desktop OS as well as on iOS and Android. The live video image is constantly fed into any OpenGL texture or background texture. Used as background texture you can create augmented reality applications. Examples can be found in the demo application under _Load Scene > Using Video > Track Chessboard_ or _Track Aruco_. 
 See [Introduction Page](http://cpvrlab.github.io/SLProject_doc/html/md__introduction.html#imageprocessing) for more information.
  * New: **[Platform independent Android build](https://github.com/cpvrlab/SLProject/wiki/Build-for-Android)** environment with Android Studio.
  * New: Updated **[BFH-SLProject-Android-App-Store-App](https://play.google.com/store/apps/details?id=ch.fhnw.comgr)**.
@@ -130,13 +130,13 @@ See [Introduction Page](http://cpvrlab.github.io/SLProject_doc/html/md__introduc
  * New: **All lights can be attached to any other node** including the camera in the scenegraph. 
 
 **Version 1.30**, 10-JAN-2016:
- * New: OpenGL forward compatibility: Shader remains unchanged and are still backward compatible to GLSL 110. For forwarding compatible contexts 3.0 and higher shaders are parsed and upgraded. 
+ * New: OpenGL forward compatibility: Shader remains unchanged and is still backward compatible with GLSL 110. For forwarding compatible contexts 3.0 and higher shaders are parsed and upgraded. 
 See [SLGLShader](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shader.html#details) in the documentation.
  * New: The class 
 [SLGLVertexArray](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_vertex_array.html#details) replaces the class SLGLBuffer and simplifies the OpenGL rendering massively.
  * New: Implemented [Travis](https://travis-ci.org/cpvrlab/SLProject) and 
 [AppVeyor](https://ci.appveyor.com/project/MarcusHudritsch/slproject) Build Tests
- * New: Over all test of all scenes with startup parameter testScene=0 with the app-demo-GLFW and app-demo-Qt.
+ * New: Overall test of all scenes with startup parameter testScene=0 with the app-demo-GLFW and app-demo-Qt.
 
 **Version 1.20**, 05-AUG-2015:
  * New: [SLBackground](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_background.html#details) class for gradient or textured OpenGL background
@@ -154,13 +154,13 @@ See [SLGLShader](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shade
  * New: Re-designed node animations
  * New: LeapMotion device interface
 
-**Version 1.00**, 1-OCT-2014: This major release is not anymore backwards compatible:
+**Version 1.00**, 1-OCT-2014: This major release is no anymore backward compatible:
  * The SLProject library is now separated as a library from the applications.
- * Simplified SLNode class: There is no more SLGroup and SLShape class needed.
- * New transform methods relative to local, parent and world space.
+ * Simplified SLNode class: There are no more SLGroup and SLShape classes needed.
+ * New transform methods relative to local, parent, and world space.
  * Improved and simplified update traversal.
  * The use of the ASSIMP library allows now to load many different 3D file formats.
- * New viewer application with extended Qt user interface and multiple sceneview display.
+ * New viewer application with extended Qt user interface and multiple sceneview displays.
  * New Oculus Rift library included. New Binding compatible with DK1 & DK2
  * New distorted stereo projection for Oculus Rift rendering.
  * New GitHub repository.
