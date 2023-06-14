@@ -1,7 +1,7 @@
 **Welcome to the SLProject4 wiki!**
-* [Online Demos](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html)
 * [SLProject Version History](https://github.com/cpvrlab/SLProject4/wiki/Version-History)
 * [How to get SLProject](https://github.com/cpvrlab/SLProject4/wiki/How-to-clone-SLProject)
+* [Online Demos](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html)
 * [SLProject Features](https://github.com/cpvrlab/SLProject4/wiki/SLProject-Features)
 * [SLProject Folder Structure](https://github.com/cpvrlab/SLProject4/wiki/Folder-Structure)
 * [Build on Windows with Visual Studio](https://github.com/cpvrlab/SLProject4/wiki/Build-on-Windows-with-VisualStudio)
