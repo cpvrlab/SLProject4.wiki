@@ -4,8 +4,8 @@
   * from [developer.android.com](https://developer.android.com/studio/index.html)
     * Install with all options left as default.
     * Remember where the Android SDK gets installed (e.g. c:\Users\???\AppData\Local\Android\sdk\)
-  * or with JetBrains Toolbox:
-    * When opening it for the first time:
+  * or with [JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/):
+    * On the Welcome Screen choose first _More Actions > SDK Manager_ to install first the latest Android SDK.
 * Startup **Android Studio** and choose **Import project (Eclipse ADT, Gradle, etc.)**
   * Choose the **build.gradle** file in the folder **apps/app-Demo-SLProject/android**
 * The SLProject demo app targets the **Android SDK 24** (= Android 6.0)
