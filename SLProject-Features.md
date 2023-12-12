@@ -8,7 +8,7 @@
   * [OpenSSL](https://www.openssl.org/) for base networking.
   * [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for Simultaneous Localization and Mapping
   * [Mediapipe](https://developers.google.com/mediapipe) for object and landmark detection
-* All features are demonstrated in the **app-Demo-SLProject** app (also [Online Examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html))
+* All features are demonstrated in the **app-Demo-SLProject** app (also [online](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html))
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
   * **Sorted per Material Rendering** for optimal few OpenGL state changes.
