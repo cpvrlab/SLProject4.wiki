@@ -13,12 +13,12 @@
 * Install the Graphviz tool with the default options.
 * On macOS you can install both tools with `brew install graphviz`
 
-**Generate the HTML Documentation**
+**Generate the HTML Documentation locally**
 * Open the Doxygen.exe (or .app on MacOS) 
- * Over the menu File > Open ... open the file `Doxyfile` in the folder **_doc**.
+ * Over the menu File > Open ... open the file `Doxyfile` in the folder **doc**.
  * Under the tab Wizard > Project adapt the `Project version or id`
- * Under the tab Wizard > Project select the `SLProject.png` in the folder **_doc** as logo.
+ * Under the tab Wizard > Project select the `SLProject.png` in the folder **doc** as logo.
  * Under the tab Expert > Dot set the correct path to the dot tool (Graphviz) in `DOT_PATH`.
  * Under the tab Run press `Run doxygen` to launch the generation process.
- * The documentation is generated into the folder **_doc**
- * After generation open the **index.html** page inside the **_doc** folder.
+ * The documentation is generated into the folder **doc**
+ * After generation open the **index.html** page inside the **doc** folder.
