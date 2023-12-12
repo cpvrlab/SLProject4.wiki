@@ -1,6 +1,6 @@
-* **Platform independent real-time 3D rendering** with OpenGL ES3 on Windows, MacOS (Intel & Arm64), Linux, Android (SDK 24+) and Apple iOS8+.
+* **Platform independent real-time 3D rendering** with OpenGL on Windows, MacOS (Intel & Arm64), Linux, Android (SDK 24+), Apple iOS8+ and Emscripten with WebAssembly and WebGL.
 * **Platform & IDE independent Code** in C++. Demo projects and exercises are provided as IDE-independent CMake projects. There are wiki pages for how to build it for Windows Visual Studio, Qt Creator, CLion, Apple XCode, and Android Studio.
-* **All dependencies included**: All dependent libraries for all platforms are included in this repository or in the cmake build process. This can be either in code form or in prebuilt form. The major dependencies that are included for all platforms (either x86_64 or arm64 architectures) are: [OpenCV](https://opencv.org/) (incl. contributions) for image processing, [assimp](https://www.assimp.org/) for model loading, [ImGui](https://github.com/ocornut/imgui) for the user interface, [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for Simultaneous Localization and Mapping, [GLFW](https://www.glfw.org/) for desktop OS OpenGL abstraction and [OpenSSL](https://www.openssl.org/) for base networking.
+* **All dependencies included**: All dependent libraries for all platforms are included in this repository or the cmake build process. This can be either in code form or in prebuilt form. The major dependencies that are included for all platforms (either x86_64 or arm64 architectures) are: [OpenCV](https://opencv.org/) (incl. contributions) for image processing, [assimp](https://www.assimp.org/) for model loading, [ImGui](https://github.com/ocornut/imgui) for the user interface, [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for Simultaneous Localization and Mapping, [GLFW](https://www.glfw.org/) for desktop OS OpenGL abstraction and [OpenSSL](https://www.openssl.org/) for base networking.
 * All features are demonstrated in the **app-Demo-SLProject** app.
 * **Hierarchical Scene Graph** with grouping and referencing.
   * **View Frustum Culling** for optimal rendering of large scenes
@@ -8,9 +8,9 @@
   * **Sorted Alpha Blending** for transparencies.
   * **Level of Detail** group nodes.
 * **3D File Import** for many formats (e.g. OBJ, FBX, 3DS, DXF, BLEND)
-* **Realtime Shadows** for all light types (directional, rectangular, point and spotlight) with shadow mapping.
+* **Realtime Shadows** for all light types (directional, rectangular, point, and spotlight) with shadow mapping.
 * **Automatic GLSL Shader Generation** for per-pixel Blinn-Phong or Cook Torrance (PBR) lighting with diffuse texture mapping, normal map bump mapping, and ambient occlusion mapping. All these material properties can be combined with shadow mapping.
-* **Particle Systeme**
+* **Particle Systems** with many configurable parameters.
 * **Full glTF PBR Material Support**
 * **Node and skeleton animation**
 * **Camera Animations**: Turntable, trackball, and first-person camera animation. Automatic camera animations for use with the IMU rotation and GPS location sensors of mobile devices.
