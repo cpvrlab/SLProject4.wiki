@@ -1,5 +1,9 @@
+**Version 4.100**, 12-Dec-2023:
+* **Particle Systems everywhere:** Thanks to the great effort of Luc Girod we can now render particle systems (SLParticleSystem) also on platforms that do not support geometry shaders (e.g. iOS and Emscripten with WebGL). See our [online example](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
+* **GPU Skinned Meshes:** Marino von Wattenwyl integrated the skinning transform for character animations into the automatically generated shaders.
+ 
 **Version 4.000**, 02-Jun-2023:
-* **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the [old URL](https://github.com/cpvrlab/SLProject).
+* **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the [old URL](https://github.com/cpvrlab/SLProject). 
 * **New: Emscripten Build:** We can now build SLProject with the [emscripten toolchain](https://emscripten.org/) for WebAssembly and run it in browsers that support this platform. At the moment these are Google Chrome, Firefox, and MS Edge. See our [online examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
 * **New: MediaPipe Integration:** For desktop OS as well as on Android we integrated [Google's MediaPipe framework](https://developers.google.com/mediapipe):
 ![AppDemoHandTracking](https://pallas.ti.bfh.ch/slproject/images/appDemo-Mediapipe-HandTracking.jpg)
