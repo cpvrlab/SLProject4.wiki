@@ -10,6 +10,7 @@ Only the main folders and files are shown here:
     * **android**: Project files for Android Studio
     * **glfw**: Project files for GLFW windows for any desktop OS.
     * **ios**: Project files for iOS devices built-in Apple XCode.
+  * **app_demo_webgl**: Demo application for the new WebGPU graphics API.
   * **exercises**: Folder with minimal OpenGL and OpenCV exercises.
 * **cmake**: Various cmake scripts are included in the various CMakeLists files.
 * **data**: Folder with assets loaded at runtime
