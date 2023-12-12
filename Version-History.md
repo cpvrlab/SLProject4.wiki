@@ -1,7 +1,7 @@
 **Version 4.100**, 12-Dec-2023:
 * **Particle Systems everywhere:** Thanks to the great effort of Luc Girod, we can now render particle systems ([SLParticleSystem](https://pallas.ti.bfh.ch/slproject/docs/class_s_l_particle_system.html)) also on platforms that do not support geometry shaders (e.g. iOS and Emscripten with WebGL). See our [online example](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
 * **GPU Skinned Meshes:** Marino von Wattenwyl integrated the skinning transform for character animations into the automatically generated shaders.
-* **New WebGPU Demo:** Also thanks to Marino von Wattenwyl we have now an example application with the new rendering API called WebGPU. WebGPU is a graphics API standard developed by the World Wide Web Consortium (W3C). It is an abstraction layer over modern graphics APIs like Vulkan, D3D12, and Metal and thus uses modern concepts such as queues, command buffers, or pipelines. WebGPU is supposed to be a 'safe' API and is generally simpler to use than Vulkan. Both graphics and compute functionality are available. Please read the extensive documentation within the source file [webgpu_demo.cpp](https://pallas.ti.bfh.ch/slproject/docs/struct_web_gpu_demo_app.html#details). The demo runs on all desktop platforms.
+* **New WebGPU Demo:** Also thanks to Marino von Wattenwyl we have now an example application with the new and promising rendering API called WebGPU. WebGPU is a graphics API standard developed by the World Wide Web Consortium (W3C). It is an abstraction layer over modern graphics APIs like Vulkan, D3D12, and Metal and thus uses modern concepts such as queues, command buffers, or pipelines. WebGPU is supposed to be a 'safe' API and is generally simpler to use than Vulkan. Both graphics and compute functionality are available. Please read the extensive documentation within the source file [webgpu_demo.cpp](https://pallas.ti.bfh.ch/slproject/docs/struct_web_gpu_demo_app.html#details). The demo runs on all desktop platforms.
  
 **Version 4.000**, 02-Jun-2023:
 * **New Repository:** We are happy to present SLProject in a new lightweight repository called SLProject4. Binaries such as images, videos, and 3D models are no longer included in this repository. From now on, these will be downloaded via cmake. The history of the old repository is still available at the [old URL](https://github.com/cpvrlab/SLProject). 
@@ -17,7 +17,7 @@
 ***
 
 **Version 3.300**, 06-Jul-2022:
-  * **New: Particle Systems:** The [SLParticleSystem](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_particle_system.html) class is a mesh in which the vertices are drawn as points. An OpenGL transform feedback buffer is used to update the particle positions on the GPU and a geometry shader is used the create two triangles per particle vertex and orient them as a billboard to the viewer. Geometry shaders are only supported under OpenGL  >= 4.0 and OpenGL ES >= 3.2. This is the case on most desktop systems and on Android SDK > 24 but not on iOS which has only OpenGL ES 3.0. See the app-Demo-SLProject under File > Load Test Scene > Particle Systems for various demo scenes: 
+  * **New: Particle Systems:** The [SLParticleSystem](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_particle_system.html) class is a mesh in which the vertices are drawn as points. An OpenGL transform feedback buffer is used to update the particle positions on the GPU and a geometry shader is used to create two triangles per particle vertex and orient them as a billboard to the viewer. Geometry shaders are only supported under OpenGL  >= 4.0 and OpenGL ES >= 3.2. This is the case on most desktop systems and on Android SDK > 24 but not on iOS which has only OpenGL ES 3.0. See the app-Demo-SLProject under File > Load Test Scene > Particle Systems for various demo scenes: 
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-Particles.png)
 
 **Version 3.200**, 11-Jan-2022:
@@ -114,7 +114,7 @@
 [SLDemoGui](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_demo_gui.html). No more slots & signal pain!
 The new UI works on all OS including iOS and Android without changing a single line of code.
 ![New UI with ImGUI](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-GLFW-ImGUI.png)
-  * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demos scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
+  * **New Volume Ray Casting Demo Scene**: New volume rendering shader in GLSL that implements ray cast volume rendering. See the demo scenes in _Load Test Scene > Volume Rendering > Head MRI ray casting_ and _Head MRI ray casting lighted_.
 ![Lighted Volume Ray Casting](http://cpvrlab.github.io/SLProject_doc/images/Ray-Cast-Volume-Rendering-Lighted.png)
   * **New Cook-Torrance Physically Based Shading**: Added new GLSL shaders _PerPixCookTorrance_ and _PerPixCookTorranceTex_ for Cook-Torrance physically based lighting calculation. See the demo scene 
 _Load Test Scene > Shader > Per Pixel Cook Torrance Lighting_. This will be the base for modern real-time physically based lighting that will replace the old Phong model. Based on the 
@@ -159,7 +159,7 @@ See [SLGLShader](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_shade
  * New: Re-designed node animations
  * New: LeapMotion device interface
 
-**Version 1.00**, 1-OCT-2014: This major release is no anymore backward compatible:
+**Version 1.00**, 1-OCT-2014: This major release is no longer backward compatible:
  * The SLProject library is now separated as a library from the applications.
  * Simplified SLNode class: There are no more SLGroup and SLShape classes needed.
  * New transform methods relative to local, parent, and world space.
