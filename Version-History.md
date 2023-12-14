@@ -1,6 +1,6 @@
 **Version 4.100**, 12-Dec-2023:
 * **Particle Systems everywhere:** Thanks to the great effort of Luc Girod, we can now render particle systems ([SLParticleSystem](https://pallas.ti.bfh.ch/slproject/docs/class_s_l_particle_system.html)) also on platforms that do not support geometry shaders (e.g. iOS and Emscripten with WebGL). See our [online example](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
-* **GPU Skinned Meshes:** Marino von Wattenwyl integrated the skinning transform for character animations into the automatically generated shaders for the GPU.
+* **GPU Skinned Meshes:** Marino von Wattenwyl integrated the skinning transform for character animations into the automatically generated GPU shaders.
 * **New WebGPU Demo:** Also thanks to Marino von Wattenwyl we have now an example application with the new and promising rendering API called WebGPU, a new standard developed by the [World Wide Web Consortium (W3C)](https://www.w3.org/TR/webgpu/). It is an abstraction layer over modern graphics APIs like Vulkan, D3D12, and Metal and thus uses modern concepts such as queues, command buffers, or pipelines. WebGPU is supposed to be a 'safe' API and is generally simpler to use than Vulkan. Both graphics and compute functionality are available. Please read the extensive documentation within the source file [webgpu_demo.cpp](https://pallas.ti.bfh.ch/slproject/docs/struct_web_gpu_demo_app.html#details). The demo runs on all desktop platforms.
  
 **Version 4.000**, 02-Jun-2023:
