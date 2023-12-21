@@ -6,11 +6,11 @@ Not all scenes from app-Demo-SLProject can run in the browser because OpenGL 4.0
 ```
 git clone https://github.com/emscripten-core/emsdk.git
 ```
-2. Install and activate the latest SDK version:
+2. Install and activate the SDK (version 3.1.50):
 ```
 cd emsdk
-./emsdk install latest
-./emsdk activate latest
+./emsdk install 3.1.50
+./emsdk activate 3.1.50
 ```
 
 # Building
