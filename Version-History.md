@@ -1,5 +1,6 @@
 **Version 4.103**, 10-Feb-2024:
 * **Old bug fix:** Thanks to the great effort of Marino von Wattenwyl we could fix an old hard bug within the PBR material shading on Android.  
+
 **Version 4.100**, 12-Dec-2023:
 * **Particle Systems everywhere:** Thanks to the great effort of Luc Girod, we can now render particle systems ([SLParticleSystem](https://pallas.ti.bfh.ch/slproject/docs/class_s_l_particle_system.html)) also on platforms that do not support geometry shaders (e.g. iOS and Emscripten with WebGL). See our [online example](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html) in your web browser.
 * **GPU Skinned Meshes:** Marino von Wattenwyl integrated the skinning transform for character animations into the automatically generated GPU shaders.
