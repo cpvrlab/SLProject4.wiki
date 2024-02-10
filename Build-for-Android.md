@@ -24,3 +24,7 @@
 * **Release Build**: 
   * Click on the left border the _Build Variants_ tab.
   * Set the _Active Build Variant_ to release.
+  * Choose _Build > Generate Signed Bundle or APK_ and select _APK_.
+    * Create or choose a signed keystone file in a secure file location.
+    * Fill in the _Key store password_, _Key alias_ and _Key password_ and click _Next_.
+    * Choose _release_ and press _Create_. The APK gets signed and written to the destination folder.
