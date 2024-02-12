@@ -26,6 +26,7 @@
   * Set the _Active Build Variant_ to release.
   * in build.gradle edit the signingConfigs to set the password of the SLProject keystore.
 
+`blabla`
     signingConfigs {
 
         release {
