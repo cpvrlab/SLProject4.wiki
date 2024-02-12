@@ -24,6 +24,16 @@
 * **Release Build**: 
   * Click on the left border the _Build Variants_ tab.
   * Set the _Active Build Variant_ to release.
+in Gradle edit the signingConfigs to set the password of the slproject keystore
+    signingConfigs {
+        // Please create your own release key with Build > Generate Signed Bundle or APK
+        release {
+            keyAlias 'slproject-release-key'
+            keyPassword '....' // Change to your key password
+            storeFile file('../slproject-release-key')
+            storePassword '....' // Change to your store password
+        }
+    }
   * Choose _Build > Generate Signed Bundle or APK_ and select _APK_.
     * Create or choose a signed keystone file in a secure file location.
     * Fill in the _Key store password_, _Key alias_ and _Key password_ and click _Next_.
