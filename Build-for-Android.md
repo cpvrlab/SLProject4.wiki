@@ -27,9 +27,8 @@
   * in build.gradle edit the signingConfigs to set the password of the SLProject keystore.
 
 
-`{
-    signingConfigs {
-
+`
+signingConfigs {
         release {
 
             keyAlias 'slproject-release-key'
