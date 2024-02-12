@@ -28,7 +28,9 @@
 
 
 `
+    
 signingConfigs {
+
         release {
 
             keyAlias 'slproject-release-key'
