@@ -33,7 +33,8 @@
             storeFile file('../slproject-release-key')
             storePassword '....' // Change to your store password
         }
-    }`
+    }
+`
 
   * Choose Build -> Build bundle -> Build APK
   
