@@ -27,19 +27,12 @@
   * in build.gradle edit the signingConfigs to set the password of the SLProject keystore.
 
 `    signingConfigs {`
-`        // Please create your own release key with Build > Generate Signed Bundle or APK`
 `        release {`
-
 `            keyAlias 'slproject-release-key'`
-
 `            keyPassword '....' // Change to your key password`
-
 `            storeFile file('../slproject-release-key')`
-
 `            storePassword '....' // Change to your store password`
-
 `        }`
-
 `    }`
 
   * Choose Build -> Build bundle -> Build APK
