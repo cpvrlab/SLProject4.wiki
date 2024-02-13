@@ -39,7 +39,7 @@
 
   * Choose Build -> Build bundle -> Build APK
   
-  If you don't have access to the SLProject keystore password, generate a new keystore and update the build.gradle.
+* **Create your keystore**: If you don't have access to the SLProject keystore password, generate a new keystore and update the build.gradle.
 
   * Choose _Build > Generate Signed Bundle or APK_ and select _APK_.
     * Create or choose a signed keystone file in a secure file location.
