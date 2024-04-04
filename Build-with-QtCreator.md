@@ -10,4 +10,4 @@
 * **Start Application**: Click on the **green run button** to start the selected application. You can select there the application and configuration to start as well:
 ![QtCreatorStartApplication](http://cpvrlab.github.io/SLProject_doc/images/SLProject-QtCreator3.png)
   * After closing the welcome dialogue you can open with the menu _File > Load Demo Scenes_ many different scenes that demonstrate the features of SLProject.
-* **Problem on MacOS-Arm64**: If you get the error "Library not loaded: /opt/homebrew/opt/ffmpeg/lib/libavcodec.60.dylib" you have to additionally install FFMPEG. You best do this with (brew)[https://brew.sh/].
+* **Problem on MacOS-Arm64**: If you get the error `Library not loaded: /opt/homebrew/opt/ffmpeg/lib/libavcodec.60.dylib` you have to additionally install FFMPEG. You best do this with [brew](https://brew.sh/). You then can install ffmpeg with: `brew install ffmpeg`.
