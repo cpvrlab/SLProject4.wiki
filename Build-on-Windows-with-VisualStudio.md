@@ -1,5 +1,5 @@
 * **You must have installed a Visual Studio IDE** with the "Desktop development with C++" option. The community version works fine.
-* [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice
+* [**Clone the SLProject GIT repository**](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice where the path is **NOT** longer than 256 characters.
 * **Generate build folder with cmake-gui app:**
   * Download and install the latest [cmake](https://cmake.org/download/).
   * Start the cmake-gui application.
