@@ -6,11 +6,11 @@ Not all scenes from app-Demo-SLProject can run in the browser because OpenGL 4.0
 ```
 git clone https://github.com/emscripten-core/emsdk.git
 ```
-2. Install and activate the SDK (version 3.1.50):
+2. Install and activate the latest SDK version:
 ```
 cd emsdk
-./emsdk install 3.1.50
-./emsdk activate 3.1.50
+./emsdk install latest
+./emsdk activate latest
 ```
 
 # Building
@@ -19,7 +19,7 @@ cd emsdk
 ```
 . <emsdk>/emsdk_env
 ```
-2. Go into the SLProject directory and check out the ```develop``` branch:
+2. Go into the SLProject directory and check out the `develop` branch:
 ```
 cd <SLProject>
 git checkout develop
@@ -28,10 +28,10 @@ git checkout develop
 ```
 mkdir cmake-build-emscripten-debug
 ```
-4. CMake by itself doesn't recognize the Emscripten toolchain. However, Emscripten provides a CMake wrapper (```emcmake```) which adds additional arguments to the CMake command to make it use the Emscripten toolchain. Run CMake with this wrapper:
+4. CMake by itself doesn't recognize the Emscripten toolchain. However, Emscripten provides a CMake wrapper (`emcmake`) which adds additional arguments to the CMake command to make it use the Emscripten toolchain. Run CMake with this wrapper:
 ```
 cd cmake-build-emscripten-debug
-emcmake cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF ..
+emcmake cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF -DSL_BUILD_WITH_MEDIAPIPE=OFF ..
 ```
 5. Build the demo:
 ```
@@ -39,29 +39,34 @@ cmake --build . --target app-Demo-SLProject
 ```
 
 ## CLion
-1. Go into the SLProject directory and check out the ```develop``` branch:
+1. Go into the SLProject directory and check out the `develop` branch:
 ```
 cd <SLProject>
 git checkout develop
 ```
 2. Open the SLProject directory in CLion:
 3. Register the Emscripten toolchain:
-    - Go to ```File > Settings > Build, Execution, Deployment > Toolchains```
-    - Add a new system toolchain and name it ```Emscripten```
-    - Set ```C compiler``` to ```<emsdk>/upstream/emscripten/emcc.sh``` (\<emsdk\> being the path to your Emscripten SDK)
-    - Set ```C++ compiler``` to ```<emsdk>/upstream/emscripten/em++.sh``` (\<emsdk\> being the path to your Emscripten SDK)
+    - Go to `File > Settings > Build, Execution, Deployment > Toolchains`
+    - Add a new system toolchain and name it `Emscripten`
+    - Set `C compiler` to `<emsdk>/upstream/emscripten/emcc.sh` (\<emsdk\> being the path to your Emscripten SDK)
+    - Set `C++ compiler` to `<emsdk>/upstream/emscripten/em++.sh` (\<emsdk\> being the path to your Emscripten SDK)
 4. Register the Emscripten Debug profile:
-    - Go to ```File > Settings > Build, Execution, Deployment > CMake```
-    - Add a new profile and name it ```Debug-Emscripten```
-    - Set the toolchain to ```Emscripten```
-    - Set the following CMake options: ```-DCMAKE_TOOLCHAIN_FILE=<emsdk>/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF``` (\<emsdk\> being the path to your Emscripten SDK)
-5. Build the project with the ```Debug-Emscripten``` profile
+    - Go to `File > Settings > Build, Execution, Deployment > CMake`
+    - Add a new profile and name it `Debug-Emscripten`
+    - Set the toolchain to `Emscripten`
+    - Set the following CMake options: `-DCMAKE_TOOLCHAIN_FILE=<emsdk>/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF -DSL_BUILD_WITH_MEDIAPIPE=OFF` (\<emsdk\> being the path to your Emscripten SDK)
+5. Build the project with the `Debug-Emscripten` profile
 
 # Running
 6. Run the server script:
 ```
+# On macOS and Linux:
 cd <SLProject>/cmake-build-emscripten-debug
-python server.py (where python is mapped to your python 3 environment. Otherwise use python3 instead)
+python3 server.py
+
+# On Windows:
+cd <SLProject>/cmake-build-emscripten-debug
+python server.py
 ```
 
 7. Open your browser and enter [http://localhost:8080](http://localhost:8080)
