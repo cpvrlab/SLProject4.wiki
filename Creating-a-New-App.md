@@ -192,7 +192,7 @@ void assemble(SLAssetManager* am, SLSceneView* sv) override
 
 If you run the app now, you should see a wooden cube instead of the previous red cube.
 
-## Adding aGUI
+## Adding a GUI
 
 SLProject uses [Dear ImGui](https://github.com/ocornut/imgui) for its GUI. The Dear ImGui setup is done behind the scenes, in our app we only have to define a function that uses Dear ImGui to build the controls.
 
