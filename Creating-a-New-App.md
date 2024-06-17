@@ -176,7 +176,7 @@ private:
 };
 ```
 
-In SLProject, all file I/O has to be performed before scene assembly. For this purpose, we override the `registerAssetsToLoad` method of `SLScene`. In there, we tell the asset loader which files need to be loaded. Currently, we load a texture asset and store it in a class member called `_woodTexture`.
+In SLProject, all file I/O has to be performed before scene assembly. For this purpose, we override the `registerAssetsToLoad` method of `SLScene`. In there, we tell the asset loader which files need to be loaded. In this example, we load a texture asset and store it in a class member called `_woodTexture`.
 
 Now that we have a wood texture, we can replace the red color on our material with that texture:
 ```c++
