@@ -70,7 +70,7 @@ emcmake cmake -Bbuild -DCMAKE_BUILD_TYPE=Debug -DSL_BUILD_WAI=OFF -DSL_BUILD_WIT
 cmake --build build --target app-Example --parallel
 ```
 
-SLProject generates a Python script for every app that serves its content over HTTP.
+For every app, SLProject generates a Python script that serves its content over HTTP.
 
 Serving on Windows:
 ```
