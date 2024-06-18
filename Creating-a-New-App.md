@@ -63,8 +63,8 @@ cmake --build build --target app-Example --parallel
 ./build/app-Example-debug
 ```
 
-**For the Web**:
-Open a terminal in the SLProject root directory, activate your Emscripten environment, and run the following commands:
+**For the Web**: 
+Read the [emscripten wiki install page](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten) on how to setup emscripten. After installation open a terminal in the SLProject root directory, activate your Emscripten environment, and run the following commands:
 ```
 emcmake cmake -Bbuild -DCMAKE_BUILD_TYPE=Debug -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF .
 cmake --build build --target app-Example --parallel
