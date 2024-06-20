@@ -22,7 +22,7 @@ sl_add_app(
 )
 ```
 
-This creates a new CMake target called `app-Example` that runs on GLFW (Windows, macOS, Linux) and Emscripten (the Web). In our example, we only have one source file to add: `AppExample.cpp`, which will contain our main function.
+This creates a new CMake target called `app-Example` that runs on GLFW (Windows, macOS, Linux) and Emscripten (the Web). We'll add support for mobile platforms [later on](#adding-support-for-mobile-platforms). In our example, we only have one source file to add: `AppExample.cpp`, which will contain our main function.
 
 We're now ready to write some C++ code. Paste the following snippet into `apps/app_example/AppExample.cpp`:
 ```c++
@@ -252,7 +252,7 @@ sl_add_app(
     
     IOS_INFO_PLIST "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/plist.in"
     IOS_DISPLAY_NAME "SL Example"
-    IOS_COPYRIGHT "Copyright <Your Name>"
+    IOS_COPYRIGHT "Copyright [Your Name]"
     IOS_ICON_NAME "AppIcon"
 )
 ```
@@ -282,7 +282,7 @@ sl_add_app(
 
     IOS_INFO_PLIST "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/plist.in"
     IOS_DISPLAY_NAME "SL Example"
-    IOS_COPYRIGHT "Copyright <Your Name>"
+    IOS_COPYRIGHT "Copyright [Your Name]"
     IOS_ICON_NAME "AppIcon"
 
     IOS_RESOURCES
