@@ -225,6 +225,75 @@ int SL_MAIN_FUNCTION(int argc, char* argv[])
 }
 ```
 
+## Adding Support for Mobile Platforms
+
+To build our app for mobile platforms, we have to specify that our app runs on Android and iOS. Open `apps/app_example/CMakeLists.txt` and add `ANDROID` and `IOS` to the list of supported platforms:
+```
+sl_add_app(
+    TARGET "app-Example"
+    PLATFORMS "GLFW;EMSCRIPTEN;ANDROID;IOS"
+    SOURCES "AppExample.cpp"
+)
+```
+
+Next, we set some platform-specific configuration options. On Android, we need to specify the directory of our Android app module. We use the `app` module in SLProject's example Android project at `apps/source/platforms/android/example_project`. Add the following configuration option:
+```
+sl_add_app(
+    ...
+    
+    ANDROID_APP_DIR "${SL_PROJECT_ROOT}/apps/source/platforms/android/example_project/app"
+)
+```
+
+On iOS, we specify an [Information Property List (Info.plist)](https://developer.apple.com/documentation/bundleresources/information_property_list) template and values for its variables. We use the `Info.plist` template from SLProject's example iOS project at `apps/source/platforms/ios/example_project`.
+```
+sl_add_app(
+    ...
+    
+    IOS_INFO_PLIST "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/plist.in"
+    IOS_DISPLAY_NAME "SL Example"
+    IOS_COPYRIGHT "Copyright <Your Name>"
+    IOS_ICON_NAME "AppIcon"
+)
+```
+
+We also have to add some additional resources for iOS like asset catalogs or storyboards:
+```
+sl_add_app(
+    ...
+    
+    IOS_RESOURCES
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Base.lproj/ViewController_iPad.xib"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Base.lproj/ViewController_iPhone.xib"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/LaunchScreenSLDemo.storyboard"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Images/Images.xcassets"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Images/LaunchImage_1024x768.png"
+)
+```
+
+This is how the final CMake configuration for your example app should look like in order to run on Windows, macOS, Linux, Android, iOS, and the Web:
+```
+sl_add_app(
+    TARGET "app-Example"
+    PLATFORMS "GLFW;EMSCRIPTEN;ANDROID;IOS"
+    SOURCES "AppExample.cpp"
+
+    ANDROID_APP_DIR "${SL_PROJECT_ROOT}/apps/source/platforms/android/example_project/app"
+
+    IOS_INFO_PLIST "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/plist.in"
+    IOS_DISPLAY_NAME "SL Example"
+    IOS_COPYRIGHT "Copyright <Your Name>"
+    IOS_ICON_NAME "AppIcon"
+
+    IOS_RESOURCES
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Base.lproj/ViewController_iPad.xib"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Base.lproj/ViewController_iPhone.xib"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/LaunchScreenSLDemo.storyboard"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Images/Images.xcassets"
+    "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/Images/LaunchImage_1024x768.png"
+)
+```
+
 ## Next Steps
 
 Now that you have created a basic example app, you can take a look at the [online documentation](https://cpvrlab.github.io/SLProject4/) or at the [demo application](https://github.com/cpvrlab/SLProject4/tree/main/apps/app_demo_slproject) to learn more.
