@@ -70,8 +70,8 @@ emcmake cmake -Bbuild -DCMAKE_BUILD_TYPE=Debug -DSL_BUILD_WAI=OFF -DSL_BUILD_WIT
 cmake --build build --target app-Example --parallel
 ```
 
-For every app, SLProject generates a Python script that serves its content over HTTP.
-Serving on Windows: `cd build; python .\serve-app-Example.py`
+For every app, SLProject generates a Python script that serves its content over HTTP. \
+Serving on Windows: `cd build; python .\serve-app-Example.py` \
 Serving on macOS and Linux: `cd build && python3 ./serve-app-Example.py`
 
 To view your app, open a browser and go to http://localhost:8080.
