@@ -14,7 +14,7 @@
 4. Copy your development team ID.
     1. Open the app `Keychain access`.
     2. Go to `login > Certificates`.
-    3. Double click on your Apple developer certificate (e.g. Apple Development: youremail@nothing.com (123456)).
+    3. Double click on your Apple developer certificate (e.g. `Apple Development: youremail@nothing.com (123456)`).
     4. In the popup window, copy (only) the ID in the line `Organisational Unit`. This is your development team ID.
 5. Open a terminal in the SLProject root directory and run the following commands (insert your development team ID at the placeholder):
     ```
