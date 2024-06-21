@@ -294,6 +294,8 @@ sl_add_app(
 )
 ```
 
+To actually build and run the app on your mobile device, follow the build guides for [Android](https://github.com/cpvrlab/SLProject4/wiki/Build-for-Android) and [iOS](https://github.com/cpvrlab/SLProject4/wiki/Build-on-MacOS-with-XCode-for-iOS).
+
 ## Next Steps
 
 Now that you have created a basic example app, you can take a look at the [online documentation](https://cpvrlab.github.io/SLProject4/) or at the [demo application](https://github.com/cpvrlab/SLProject4/tree/main/apps/app_demo_slproject) to learn more.
