@@ -25,6 +25,7 @@
 7. In the top bar, select the scheme `app-Demo-SLProject`.
 8. Plug in your iPhone or iPad.
 9. In the top bar, select your connected device.
+   - SLProject doesn't run on iOS simulators because we only provide library prebuilts for actual iOS devices.
 10. Click on the start button at the top to install and launch the app on your device.
 11. If you get a dialog saying "The request to open ch.bfh.ti.app-Demo-SLProject failed", tell your device to trust your development team.
     1. On your device, go to `Settings > General > VPN & Device Management`.
