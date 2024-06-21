@@ -1,6 +1,6 @@
 ## Requirements
-- an iPhone or an iPad
-- an Apple ID and a free developer account
+- An iPhone or an iPad
+- An Apple ID and a free developer account
 - Xcode
 - CMake &ge; 3.15 ([Download](https://cmake.org/download/))
 
