@@ -1,7 +1,7 @@
 ## Requirements
-- Install Android Studio either from [developer.android.com](https://developer.android.com/studio) or using [JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/)
-- Install [CMake](https://cmake.org/download/) &ge; 3.15
 - An Android device in developer mode with USB debugging enabled
+- Android Studio (can be installed from [developer.android.com](https://developer.android.com/studio) or using [JetBrains Toolbox](https://www.jetbrains.com/toolbox-app/))
+- CMake &ge; 3.15 ([Download](https://cmake.org/download/))
 
 ## Building and Running
 1. [Clone the Git repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice.
