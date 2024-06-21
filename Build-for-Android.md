@@ -21,7 +21,7 @@
 
 ## Building a Different App
 1. Go to `File > Settings... > Build, Execution, Deployment > Gradle-Android Compiler`
-2. Set `Command-line Options` to `-PappLibraryName=[Name of your app]`
+2. Set `Command-line Options` to `-PappLibraryName=<Name of your app>`
     - To build the node demo, enter `-PappLibraryName=app-Demo-Node`
     - To build the example app from the [guide to creating a new app](https://github.com/cpvrlab/SLProject4/wiki/Creating-a-New-App), enter `-PappLibraryName=app-Example`
 
