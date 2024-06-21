@@ -20,11 +20,11 @@
 11. After a successful build, click on the green start button to install and launch the app on your device.
 
 ## Building a Different App
-1. Go to `File > Settings... > Build, Execution, Deployment > Gradle-Android Compiler`
-2. Set `Command-line Options` to `-PappLibraryName=<Name of your app>`
-    - To build the node demo, enter `-PappLibraryName=app-Demo-Node`
-    - To build the example app from the [guide to creating a new app](https://github.com/cpvrlab/SLProject4/wiki/Creating-a-New-App), enter `-PappLibraryName=app-Example`
-3. Build and start again
+1. Go to `File > Settings... > Build, Execution, Deployment > Gradle-Android Compiler`.
+2. Set `Command-line Options` to `-PappLibraryName=<Name of your app>`.
+    - To build the node demo, enter `-PappLibraryName=app-Demo-Node`.
+    - To build the example app from the [guide to creating a new app](https://github.com/cpvrlab/SLProject4/wiki/Creating-a-New-App), enter `-PappLibraryName=app-Example`.
+3. Build and start again.
 
 ## Creating a Release Build
 1. On the left-hand side, switch to the _Build Variants_ tab.
@@ -40,8 +40,8 @@
         }
     }
     ```
-4. Choose `Build > Build bundle > Build APK`
-5. Create your keystore: If you don't have access to the SLProject keystore password, generate a new keystore and update the `build.gradle` file
+4. Choose `Build > Build bundle > Build APK`.
+5. Create your keystore: If you don't have access to the SLProject keystore password, generate a new keystore and update the `build.gradle` file.
     1. Choose `Build > Generate Signed Bundle or APK` and select `APK`.
         1. Create or choose a signed keystone file in a secure file location.
         2. Fill in the `Key store password`, `Key alias` and `Key password` and click `Next`.
