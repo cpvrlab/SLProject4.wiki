@@ -24,6 +24,7 @@
 2. Set `Command-line Options` to `-PappLibraryName=<Name of your app>`
     - To build the node demo, enter `-PappLibraryName=app-Demo-Node`
     - To build the example app from the [guide to creating a new app](https://github.com/cpvrlab/SLProject4/wiki/Creating-a-New-App), enter `-PappLibraryName=app-Example`
+3. Build and start again
 
 ## Creating a Release Build
 1. On the left-hand side, switch to the _Build Variants_ tab.
