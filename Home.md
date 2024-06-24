@@ -15,7 +15,7 @@
 * [How to contribute](https://github.com/cpvrlab/SLProject4/wiki/How-to-contribute)
 * [How to generate the documentation](https://github.com/cpvrlab/SLProject4/wiki/How-to-Generate-the-Documentation)
 * [Coding Style for Contributors](https://github.com/cpvrlab/SLProject4/wiki/SLProject-Coding-Style)
-* [Online Documentation](https://cpvrlab.github.io/SLProject4/) and [Online Examples](https://pallas.ti.bfh.ch/slproject/docs/example-scenes.html)
+* [Online Documentation](https://cpvrlab.github.io/SLProject4/) and [Online Examples](https://cpvrlab.github.io/SLProject4/example-scenes.html)
 * [Data Protection Declaration for SLProject Demo App](https://github.com/cpvrlab/SLProject4/wiki/SLProject-Demo-App:-Data-Protection-Declaration)
 
 [![Build Windows](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml/badge.svg)](https://github.com/cpvrlab/SLProject4/actions/workflows/build-x86_64-windows.yml)
