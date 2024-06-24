@@ -30,7 +30,12 @@
 4. Open the command palette (`Ctrl + Shift + P`) and enter `CMake: Scan for Kits`
 5. In the command palette, enter `CMake: Select a Kit` and select the Clang/LLVM toolchain:
     - On Windows, select `Clang-cl <version> x86_64-pc-windows-msvc`
+        - Make sure you select `Clang-cl` and not `Clang`!
+        - Example: `Clang-cl 18.1.6 x86_64-pc-windows-msvc`
     - On macOS, select `Clang <version> <architecture>-apple-darwin<version>`
+        - Example: `Clang 15.0.0 arm64-apple-darwin-23.4.0`
+    - On Linux, select `Clang <version> <architecture>-unknown-linux-gnu`
+        - Example: `Clang 17.0.0 x86_64-unknown-linux-gnu`
 6. Run the command `CMake: Configure`
 
 ## Running
