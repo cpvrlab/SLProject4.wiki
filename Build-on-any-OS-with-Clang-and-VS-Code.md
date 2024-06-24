@@ -36,9 +36,9 @@
         - Example: `Clang 15.0.0 arm64-apple-darwin-23.4.0`
     - On Linux, select `Clang <version> <architecture>-unknown-linux-gnu`
         - Example: `Clang 17.0.0 x86_64-unknown-linux-gnu`
-6. Run the command `CMake: Configure`
-7. Open your VS Code settings, switch to `Workspace`, and go to `Extensions > clangd`
-8. Add the following clangd argument (`Clangd: Arguments`): `--compile-commands-dir=build`
+6. Open your VS Code settings, switch to `Workspace`, and go to `Extensions > clangd`
+7. Add the following clangd argument (`Clangd: Arguments`): `--compile-commands-dir=build`
+8. Run the command `CMake: Configure`
 9. Restart clangd by opening the command palette and entering `clangd: Restart language server`
 
 ## Running
