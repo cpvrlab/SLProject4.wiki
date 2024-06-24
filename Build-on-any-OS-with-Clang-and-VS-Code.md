@@ -37,6 +37,9 @@
     - On Linux, select `Clang <version> <architecture>-unknown-linux-gnu`
         - Example: `Clang 17.0.0 x86_64-unknown-linux-gnu`
 6. Run the command `CMake: Configure`
+7. Open your VS Code settings, switch to `Workspace`, and go to `Extensions > clangd`
+8. Add the following clangd argument (`Clangd: Arguments`): `--compile-commands-dir=build`
+9. Restart clangd by opening the command palette and entering `clangd: Restart language server`
 
 ## Running
 1. Open the command palette and enter `CMake: Set Debug Target`
@@ -57,10 +60,10 @@ Additionally, there are buttons in the Status Bar at the bottom to build, debug,
 1. [Activate your Emscripten environment](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten#installation)
 2. In a terminal, run: `emcmake cmake -Bbuild-emscripten -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON .`
 3. Open your VS Code settings, switch to `Workspace`, and go to `Extensions > clangd`
-4. Add the following clangd argument (`Clangd: Arguments`): `--compile-commands-dir=build-emscripten`
+4. Change the argument to: `--compile-commands-dir=build-emscripten`
 5. clangd requires some additional configuration to work with Emscripten. Run the script `scripts/configure_clangd_emscripten.py` with the path to the build directory:
     - On Windows: `python .\scripts\configure_clangd_emscripten.py build-emscripten`
     - On macOS and Linux: `python3 ./scripts/configure_clangd_emscripten.py build-emscripten`
 6. Restart clangd by opening the command palette and entering `clangd: Restart language server`
 
-To revert back to your normal development environment, remove the clangd argument from step 4 in your VS Code settings, delete the file `.clangd`, and restart the language server.
+To revert back to your normal development environment, set the clangd argument in your VS Code settings back to `--compile-commands-dir=build`, delete the file `.clangd`, and restart the language server.
