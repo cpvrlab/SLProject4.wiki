@@ -6,7 +6,7 @@
 * [Build on Windows with Visual Studio](https://github.com/cpvrlab/SLProject4/wiki/Build-on-Windows-with-VisualStudio)
 * [Build on any OS with Clang and Visual Studio Code](https://github.com/cpvrlab/SLProject4/wiki/Build-on-any-OS-with-Clang-and-VS-Code)
 * [Build on any OS with QtCreator](https://github.com/cpvrlab/SLProject4/wiki/Build-with-QtCreator), [Visual Studio Code](https://github.com/cpvrlab/SLProject4/wiki/Build-on-any-OS-with-Visual-Studio-Code) or [Clion](https://github.com/cpvrlab/SLProject4/wiki/Build-on-any-OS-with-CLion)
-* [Build on any OS with Android Studio](https://github.com/cpvrlab/SLProject4/wiki/Build-for-Android)
+* [Build on any OS with Android Studio](https://github.com/cpvrlab/SLProject4/wiki/Build-for-Android) for Android
 * [Build on Ubuntu Linux](https://github.com/cpvrlab/SLProject4/wiki/Build-on-Ubuntu-Linux) or on [Raspbian Linux](https://github.com/cpvrlab/SLProject4/wiki/Build-on-Raspbian-Linux)
 * [Build on MacOS with XCode for MacOS](https://github.com/cpvrlab/SLProject4/wiki/Build-on-MacOS-with-XCode-for-MacOS) or [iOS](https://github.com/cpvrlab/SLProject4/wiki/Build-on-MacOS-with-XCode-for-iOS)
 * [Build for the Web with Emscripten](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten)
