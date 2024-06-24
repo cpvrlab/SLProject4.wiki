@@ -42,3 +42,25 @@
 1. Open the command palette and enter `CMake: Set Debug Target`
 2. Select `app-Demo-SLProject` to run the SLProject demo application
 3. Run the command `CMake: Debug` to build and launch the application
+
+## How to...
+### Use CMake Without the Command Palette
+Most CMake configuration options are also available in the CMake view. To open the CMake view, click on the CMake icon in the Activity Bar on the left-hand side of the VS Code window. Here, you can configure:
+- The kit (toolchain)
+- The build type (Debug/Release)
+- The target to build
+- The target to launch/debug
+
+Additionally, there are buttons in the Status Bar at the bottom to build, debug, and launch the selected target.
+
+### Develop for Emscripten
+1. [Activate your Emscripten environment](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten#installation)
+2. In a terminal, run: `emcmake cmake -Bbuild-emscripten -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON .`
+3. Open your VS Code settings, switch to `Workspace`, and go to `Extensions > clangd`
+4. Add the following clangd argument (`Clangd: Arguments`): `--compile-commands-dir=build-emscripten`
+5. clangd requires some additional configuration to work with Emscripten. Run the script `scripts/configure_clangd_emscripten.py` with the path to the build directory:
+  - On Windows: `python .\scripts\configure_clangd_emscripten.py build-emscripten`
+  - On macOS and Linux: `python3 ./scripts/configure_clangd_emscripten.py build-emscripten`
+6. Restart clangd by opening the command palette and entering `clangd: Restart language server`
+
+To revert back to your normal development environment, remove the clangd argument from step 4 in your VS Code settings, delete the file `.clangd`, and restart the language server.
