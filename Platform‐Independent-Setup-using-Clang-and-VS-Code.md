@@ -1,5 +1,5 @@
 ## Why?
-[Clang](https://en.wikipedia.org/wiki/Clang) is a compiler that runs on and generates code for Windows, Linux, and macOS. Clang is a drop-in replacement for each platforms "native" compiler (Microsoft Visual C++ on Windows, GCC on Linux, and AppleClang on Apple devices) because it provides a compatible command-line interface and emits compatible code. For example, you can mix Windows libraries built with MSVC and Clang and use the linker of either toolchain to produce the final binary. Using the same compiler on every platform is convenient because you get the same command-line options, error messages, quality of generated code, bugs, etc.
+[Clang](https://en.wikipedia.org/wiki/Clang) is a compiler that runs on and generates code for Windows, Linux, and macOS. Clang is a drop-in replacement for each platforms "native" compiler (Microsoft Visual C++ on Windows, GCC on Linux, on Apple devices, it _is_ the native compiler) because it provides a compatible command-line interface and emits compatible code. For example, you can mix Windows libraries built with MSVC and Clang and use the linker of either toolchain to produce the final binary. Using the same compiler on every platform is convenient because you get the same tools (sanitizers, profilers), error messages, quality of generated code, bugs, etc.
 
 [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) is a cross-platform editor developed by Microsoft. VS Code is heavily customizable, depending on official or community-developed extensions for most of its functionality. You get the extensibility of something like Vim together with a graphical interface that comes close to full-blown IDEs. Language support in VS Code is generally implemented using [language servers](https://microsoft.github.io/language-server-protocol) that provide features like code completion, go to definition, renaming, etc. to the editor. For C/C++, a very popular language server is [clangd](https://clangd.llvm.org), which of course integrates seamlessly with Clang.
 
@@ -59,8 +59,8 @@ Additionally, there are buttons in the Status Bar at the bottom to build, debug,
 3. Open your VS Code settings, switch to `Workspace`, and go to `Extensions > clangd`
 4. Add the following clangd argument (`Clangd: Arguments`): `--compile-commands-dir=build-emscripten`
 5. clangd requires some additional configuration to work with Emscripten. Run the script `scripts/configure_clangd_emscripten.py` with the path to the build directory:
-  - On Windows: `python .\scripts\configure_clangd_emscripten.py build-emscripten`
-  - On macOS and Linux: `python3 ./scripts/configure_clangd_emscripten.py build-emscripten`
+    - On Windows: `python .\scripts\configure_clangd_emscripten.py build-emscripten`
+    - On macOS and Linux: `python3 ./scripts/configure_clangd_emscripten.py build-emscripten`
 6. Restart clangd by opening the command palette and entering `clangd: Restart language server`
 
 To revert back to your normal development environment, remove the clangd argument from step 4 in your VS Code settings, delete the file `.clangd`, and restart the language server.
