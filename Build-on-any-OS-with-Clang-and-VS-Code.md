@@ -6,12 +6,13 @@
 ## Requirements
 
 ### Windows
-- A Clang/LLVM toolchain ([Latest release](https://github.com/llvm/llvm-project/releases/latest))
+- A Clang/LLVM toolchain: Open a PowerShell and enter `winget install "LLVM"`
 - Visual Studio Build Tools ([Download](https://visualstudio.microsoft.com/downloads/?q=build+tools))
+- Ninja: Open a PowerShell and enter `winget install "Ninja-build.Ninja"` 
 - VS Code ([Download](https://code.visualstudio.com/download))
 
 ### macOS
-- Xcode (Apple's fork of Clang called AppleClang comes with Xcode)
+- Xcode (Apple's fork of Clang called Apple Clang comes with Xcode)
 - VS Code ([Download](https://code.visualstudio.com/download))
 
 ### Linux
