@@ -23,7 +23,7 @@
 1. [Clone the Git repository](https://github.com/cpvrlab/SLProject/wiki/How-to-clone-SLProject) into a directory of your choice.
 2. Open the project in VS Code:
     - On macOS and Linux: Start VS Code, go to `File > Open Folder...`, and select the SLProject root directory
-    - On Windows: Open a [Developer Powershell](https://learn.microsoft.com/en-us/visualstudio/ide/reference/command-prompt-powershell?view=vs-2022) so Clang can find your MSVC toolchain and enter `code <Your SLProject root directory>`
+    - On Windows: Open a [Developer PowerShell](https://learn.microsoft.com/en-us/visualstudio/ide/reference/command-prompt-powershell?view=vs-2022) so Clang can find your MSVC toolchain and enter `code <Your SLProject root directory>`
 3. Install and enable the following extensions:
     - [C/C++ by Microsoft](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
     - [clangd by LLVM](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd)
