@@ -10,11 +10,13 @@
     - You can just leave the default options in the `SDK Components Setup` screen.
 4. In the `Welcome to Android Studio` dialog, click `Open`.
 5. Select the directory `<SLProject root directory>/apps/source/platforms/android/example_project/` and click `OK`.
-6. Go to `Tools > SDK Manager > SDK Tools`.
-7. Make sure the checkboxes `NDK (Side by side) > 21.4.7075529` and `Google USB driver` are enabled and click `OK`.
+6. Go to `Tools > SDK Manager > SDK Tools`:
+    - Make sure the checkboxes `NDK (Side by side) > 21.4.7075529` and `Google USB driver` are enabled and click `OK`.
+    - Make sure that cmake 3.22.1 is installed.
 8. Plug in your Android device and allow USB debugging for this computer.
 9. Select your device as the running device in the top bar.
 10. Build the project by pressing the hammer button or choosing `Build > Make Module 'exampleproject.app'`.
+    - By this, you are building the app_demo_slproject app.
     - SLProject cannot be built for architectures other than `arm64-v8a` because we only provide library prebuilts for this architecture.
     - This also means that SLProject doesn't run on x86 Android emulators.
 11. After a successful build, click on the green start button to install and launch the app on your device.
