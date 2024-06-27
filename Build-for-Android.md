@@ -22,7 +22,7 @@
 11. After a successful build, click on the green start button to install and launch the app on your device.
 
 ## Building a Different App
-1. Go to `File > Settings... > Build, Execution, Deployment > Gradle-Android Compiler`.
+1. Go to `File > Settings... > Build, Execution, Deployment > Gradle-Android Compiler`. On Macs the settings are under  `Android Studio > Settings...`.
 2. Set `Command-line Options` to `-PappLibraryName=<Name of your app>`.
     - To build the node demo, enter `-PappLibraryName=app-Demo-Node`.
     - To build the example app from the [guide to creating a new app](https://github.com/cpvrlab/SLProject4/wiki/Creating-a-New-App), enter `-PappLibraryName=app-Example`.
