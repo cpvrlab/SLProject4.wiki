@@ -66,13 +66,13 @@ cmake --build build --target app-Example --parallel
 ### For the Web 
 Read the [build page for Emscripten](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten) on how to setup emscripten. After installation, open a terminal in the SLProject root directory, activate your Emscripten environment, and run the following commands:
 ```
-emcmake cmake -Bbuild -DCMAKE_BUILD_TYPE=Debug -DSL_BUILD_WAI=OFF -DSL_BUILD_WITH_OPENSSL=OFF .
-cmake --build build --target app-Example --parallel
+emcmake cmake -Bbuild-emscripten -DCMAKE_BUILD_TYPE=Debug .
+cmake --build build-emscripten --target app-Example --parallel
 ```
 
 For every app, SLProject generates a Python script that serves its content over HTTP. \
-Serving on Windows: `cd build; python .\serve-app-Example.py` \
-Serving on macOS and Linux: `cd build && python3 ./serve-app-Example.py`
+Serving on Windows: `cd build-emscripten; python .\serve-app-Example.py` \
+Serving on macOS and Linux: `cd build-emscripten && python3 ./serve-app-Example.py`
 
 To view your app, open a browser and go to http://localhost:8080.
 
