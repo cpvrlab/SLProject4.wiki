@@ -62,11 +62,11 @@ Not all scenes from app-Demo-SLProject can run in the browser because OpenGL 4.0
     ```
     # On macOS and Linux:
     cd <SLProject>/cmake-build-emscripten-debug
-    python3 serve-app-Demo-SLProject.py
+    python3 serve-app-demo.py
 
     # On Windows:
     cd <SLProject>/cmake-build-emscripten-debug
-    python serve-app-Demo-SLProject.py
+    python serve-app-demo.py
     ```
 
 7. Open your browser and enter [http://localhost:8080](http://localhost:8080)
