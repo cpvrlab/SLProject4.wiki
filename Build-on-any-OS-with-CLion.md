@@ -16,7 +16,7 @@
   * Press the _+_ button to add a new configuration (CLion automatically chooses the Release configuration)
   * Add the CMake option _-G Ninja_ if you use Windows and want to run parallel builds
   * Press _OK_
-* **To run the demo application** set the _app_Demo_SLProject | Release_ as the _startup project_.
+* **To run the demo application** set the _app-demo | Release_ as the _startup project_.
   * Press the _Run button_ to start the app.
   * After closing the welcome dialogue you can open with the menu _File > Load Demo Scenes_ many different scenes that demonstrate the features of SLProject.
 
