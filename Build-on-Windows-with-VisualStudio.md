@@ -16,6 +16,6 @@
   * For Visual Studio 17 2022 the generation changed to _cmake -G "Visual Studio 17 2022" -A x64 .._
   * Double-click the generated **SLProject.sln** solution file to open Visual Studio.
 * **Build all projects** by right-clicking > Build on the **ALL_BUILD** project. It should build all projects without error.
-* **To run the demo application** you must first set the _app_Demo_SLProject_ as the _startup project_ with _right-click > Set as Startup Project_.
+* **To run the demo application** you must first set the _app-demo_ as the _startup project_ with _right-click > Set as Startup Project_.
   * To run the application you choose _Debug > Start without Debugging_.
   * After closing the welcome dialogue you can open with the menu _File > Load Demo Scenes_ many different scenes that demonstrate the features of SLProject.
