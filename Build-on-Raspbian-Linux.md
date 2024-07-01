@@ -32,7 +32,7 @@ cd <SLProject root>
 mkdir build
 cd build
 cmake .. -DSL_BUILD_WAI=off -DCMAKE_BUILD_TYPE=Release
-cmake --build . --target app-Demo-SLProject
+cmake --build . --target app-demo
 ```
 6. Install the Weston Wayland server and XWayland:
 ```
@@ -52,5 +52,5 @@ weston-launch
 ```
 10. Open a new terminal (top left icon) and launch the demo:
 ```
-<SLProject root>/build/app-Demo-SLProject-release
+<SLProject root>/build/app-demo-release
 ```
