@@ -22,7 +22,7 @@ sl_add_app(
 )
 ```
 
-This creates a new CMake target called `app-Example` that runs on GLFW (Windows, macOS, Linux) and Emscripten (the Web). We'll add support for mobile platforms [later on](#adding-support-for-mobile-platforms). In our example, we only have one source file to add: `AppExample.cpp`, which will contain our main function.
+This creates a new CMake target called `app-example` that runs on GLFW (Windows, macOS, Linux) and Emscripten (the Web). We'll add support for mobile platforms [later on](#adding-support-for-mobile-platforms). In our example, we only have one source file to add: `AppExample.cpp`, which will contain our main function.
 
 We're now ready to write some C++ code. Paste the following snippet into `apps/app_example/AppExample.cpp`:
 ```c++
@@ -51,7 +51,7 @@ Building and running the app involves some platform-specific steps.
 Open a [Developer PowerShell](https://learn.microsoft.com/en-us/visualstudio/ide/reference/command-prompt-powershell?view=vs-2022) in the SLProject root directory and run the following commands:
 ```
 cmake -Bbuild .
-cmake --build build --target app-Example --config Debug --parallel
+cmake --build build --target app-example --config Debug --parallel
 .\build\Debug\app-example-debug
 ```
 
@@ -230,7 +230,7 @@ int SL_MAIN_FUNCTION(int argc, char* argv[])
 To build our app for mobile platforms, we have to specify that our app runs on Android and iOS. Open `apps/app_example/CMakeLists.txt` and add `ANDROID` and `IOS` to the list of supported platforms:
 ```
 sl_add_app(
-    TARGET "app-Example"
+    TARGET "app-example"
     PLATFORMS "GLFW;EMSCRIPTEN;ANDROID;IOS"
     SOURCES "AppExample.cpp"
 )
