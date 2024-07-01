@@ -26,22 +26,22 @@
 ***
 
 **Version 3.300**, 06-Jul-2022:
-  * **New: Particle Systems:** The [SLParticleSystem](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_particle_system.html) class is a mesh in which the vertices are drawn as points. An OpenGL transform feedback buffer is used to update the particle positions on the GPU and a geometry shader is used to create two triangles per particle vertex and orient them as a billboard to the viewer. Geometry shaders are only supported under OpenGL  >= 4.0 and OpenGL ES >= 3.2. This is the case on most desktop systems and on Android SDK > 24 but not on iOS which has only OpenGL ES 3.0. See the app-Demo-SLProject under File > Load Test Scene > Particle Systems for various demo scenes: 
+  * **New: Particle Systems:** The [SLParticleSystem](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_particle_system.html) class is a mesh in which the vertices are drawn as points. An OpenGL transform feedback buffer is used to update the particle positions on the GPU and a geometry shader is used to create two triangles per particle vertex and orient them as a billboard to the viewer. Geometry shaders are only supported under OpenGL  >= 4.0 and OpenGL ES >= 3.2. This is the case on most desktop systems and on Android SDK > 24 but not on iOS which has only OpenGL ES 3.0. See the app-demo under File > Load Test Scene > Particle Systems for various demo scenes: 
 ![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-Particles.png)
 
 **Version 3.200**, 11-Jan-2022:
   * **New: Automatic Shader Generation for PBR Materials** with Cook Torrance lighting equation. PBR stands for Physically Based Rendering and is the state-of-the-art material definition introduced by Unreal Engine 4. Materials have now either the _Blinn Phong_ or the _Cook Torrance_ light model and both get the GLSL shader code generated automatically depending on the material parameters, the no. of lights, and with or without shadow mapping. See [SLGLProgramGenerated](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_g_l_program_generated.html) for more details.
-  * **New: glTF File format support** with PBR materials (see the app-Demo-SLProject under File > Load Test Scene > glTF Sample Models): 
-![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-glTF.jpg)
-  * **New: Cascaded Shadow Mapping** with automatic shader generation (see the app-Demo-SLProject under File > Load Test Scene > Benchmarks > Level of Detail): 
+  * **New: glTF File format support** with PBR materials (see the app-demo under File > Load Test Scene > glTF Sample Models): 
+![AppDemoGLTF](http://cpvrlab.github.io/SLProject_doc/images/app-Demoapp-Demo-SLProject-glTF.jpg)
+  * **New: Cascaded Shadow Mapping** with automatic shader generation (see the app-demo under File > Load Test Scene > Benchmarks > Level of Detail): 
 ![AppDemoCSM1](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM1.jpg)
  Colored shadow cascades:
 ![AppDemoCSM2](http://cpvrlab.github.io/SLProject_doc/images/app-Demo-CSM2.jpg)
-  * **New: Level of Detail Node** that allows multiple child nodes of different levels. See [SLNodeLOD](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_node_l_o_d.html) for more detail and the new benchmark scene in app-Demo-SLProject under File > Load Test Scene > Benchmarks.
+  * **New: Level of Detail Node** that allows multiple child nodes of different levels. See [SLNodeLOD](http://cpvrlab.github.io/SLProject_doc/html/class_s_l_node_l_o_d.html) for more detail and the new benchmark scene in app-demo under File > Load Test Scene > Benchmarks.
   * **New: Minimal OpenCV demo for YOLO V3** object detection.
 
 **Version 3.120**, 29-Jun-2021:
-  * **New: Image-based lighting** test scene (see the app-Demo-SLProject under File > Load Test Scene > Shader > Image Based Lighting. Increasing roughness with environment reflection from left to right. Increasing metalness from bottom to top: 
+  * **New: Image-based lighting** test scene (see the app-demo under File > Load Test Scene > Shader > Image Based Lighting. Increasing roughness with environment reflection from left to right. Increasing metalness from bottom to top: 
 ![ImageBasedLighing](http://cpvrlab.github.io/SLProject_doc/images/ImageBasedLighting.jpg)
 
 **Version 3.110**, 19-Mar-2021:
@@ -70,7 +70,7 @@
 **Version 2.400**, 23-OCT-2019 (master branch):
   * **New library _WAI_** that stands for _Where Am I_. It uses the [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) for [Simultaneous Localisation and Mapping](https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping). All dependencies are included and prebuilt for Windows, macOS, Linux, and Android. New _app-Demo-WAI_ for 3D point cloud creation with ORB-SLAM.
   * **New Video Resolutions**: You can set now the video resolution on mobile devices over the menu _Video Sensor > Resolutions_.
-  * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-Demo-SLProject over the menu _Preferences > Viewport Aspect_.
+  * **New Viewport Setting**: A scene view can now define a specific viewport that allows specific aspect ratios. You can test this in the app-demo over the menu _Preferences > Viewport Aspect_.
   * **Improved Camera Calibration**: If available, we use now the device information from Android about the focal length to improve the guessed calibration.
   * **New Library structure into subparts**:
     * All classes with SL (SceneLibrary) contain the scenegraph functionality.
@@ -83,7 +83,7 @@
   * **Added Bresenham line drawing example** in the _apps/examples_ folder.
 
 **Version 2.30**, 1-NOV-2018:
-  * **New build configuration in CMake**: All project definitions for Visual Studio, Qt Creator, XCode, and Android Studio got replaced by IDE-independent CMakeLists files. The wiki pages for the various IDEs and platforms got adapted.
+  * **New build configuration in CMake**: All project definitions for Visual Studio, Qt Creator, XCode, and Android Studio got replaced by IDE-independent CMakeLists files. The wiki pages for the various IDEs and platforms were adapted.
   * **No more large submodules for prebuilt libraries**: The prebuilt libraries such as OpenCV get downloaded and installed automatically by the new cmake scripts.
   * **New consistent code format with Clang-Format**: See the [Code-Style wiki page](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style) for detailed information on how to integrate clang-format into various IDEs.  
   * **New vertex selection mode**: Besides selecting a single object by double-clicking it, you can now also select multiple vertices by rectangle selection with CTRL-LMB.
