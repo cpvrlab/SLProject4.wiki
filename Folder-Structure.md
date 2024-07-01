@@ -1,18 +1,21 @@
 After cloning the GIT repository you will have the following folders in the root folder.
 Only the main folders and files are shown here:
 
-* **.gitignore**: Important hidden file with all file and folder patterns that should be ignored by GIT.
+* **.gitignore**: Important hidden file with all file and folder patterns that GIT should ignore.
 * **.clangformat**: Important hidden configuration file for the clangformat formatting system. See also [Coding Style](https://github.com/cpvrlab/SLProject/wiki/SLProject-Coding-Style).
 * **apps**:
-  * **app_demo_imgui**: Demo app from the ImGui UI framework. This is the original ImGui demo app that could be used as a simple starting point for any platform-independent GUI app. See the [YouTube video from the Cerno](https://www.youtube.com/watch?v=vWXrFetSH8w) why and how you can do that.
-  * **app_demo_node**: GLFW-app that demonstrates all node transform possibilities. 
-  * **app_demo_slproject**: SLProject demo app for GLFW desktop, iOS and Android OS.
-    * **android**: Project files for Android Studio
-    * **glfw**: Project files for GLFW windows for any desktop OS.
-    * **ios**: Project files for iOS devices built-in Apple XCode.
-  * **app_demo_webgl**: Demo application for the new WebGPU graphics API from the [World Wide Web Consortium (W3C)](https://www.w3.org/TR/webgpu/). See the extensive documentation within the [source code](https://pallas.ti.bfh.ch/slproject/docs/struct_web_gpu_demo_app.html#details).
+  * **app_demo**: SLProject demo app for GLFW desktop, iOS and Android OS.
+  * **app_imgui**: Demo app from the ImGui UI framework. This original ImGui demo app could be used as a simple starting point for any platform-independent GUI app. See the [YouTube video from the Cerno](https://www.youtube.com/watch?v=vWXrFetSH8w) why and how you can do that.
+  * **app_node**: GLFW-app that demonstrates all node transform possibilities. 
+  * **app_webgl**: Demo application for the new WebGPU graphics API from the [World Wide Web Consortium (W3C)](https://www.w3.org/TR/webgpu/). See the extensive documentation within the [source code](https://pallas.ti.bfh.ch/slproject/docs/struct_web_gpu_demo_app.html#details).
   * **exercises**: Folder with minimal OpenGL and OpenCV exercises.
-* **cmake**: Various cmake scripts are included in the various CMakeLists files.
+  * **sources**: Source files common to all apps.
+    * **platforms**:
+      * **android**: Top-level code for the Android platform.
+      * **emscripten**: Top-level code for the Emscripten web platform.
+      * **glfw**: Top-level code for the glfw desktop platform.
+      * **iOS**: Top-level code for the iOS platform.
+* **cmake**: Various cmake scripts are included in the CMakeLists files.
 * **data**: Folder with assets loaded at runtime
   * **calibrations**: Folder with video calibration and tracking marker files
   * **images**: Folder with texture and font images
