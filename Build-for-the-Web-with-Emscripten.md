@@ -35,7 +35,7 @@ Not all scenes from app-Demo-SLProject can run in the browser because OpenGL 4.0
     ```
 5. Build the demo:
     ```
-    cmake --build . --target app-Demo-SLProject
+    cmake --build . --target app-demo
     ```
 
 ### CLion
