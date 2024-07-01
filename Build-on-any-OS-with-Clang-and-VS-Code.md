@@ -1,5 +1,5 @@
 ## Why?
-[Clang](https://en.wikipedia.org/wiki/Clang) is a compiler that runs on and generates code for Windows, Linux, and macOS. Clang is a drop-in replacement for each platforms "native" compiler (Microsoft Visual C++ on Windows, GCC on Linux, on Apple devices, it _is_ the native compiler) because it provides a compatible command-line interface and emits compatible code. For example, you can mix Windows libraries built with MSVC and Clang and use the linker of either toolchain to produce the final binary. Using the same compiler on every platform is convenient because you get the same tools (sanitizers, profilers), error messages, quality of generated code, bugs, etc.
+[Clang](https://en.wikipedia.org/wiki/Clang) is a compiler that runs on and generates code for Windows, Linux, and macOS. Clang is a drop-in replacement for each platform "native" compiler (Microsoft Visual C++ on Windows, GCC on Linux, on Apple devices, it _is_ the native compiler) because it provides a compatible command-line interface and emits compatible code. For example, you can mix Windows libraries built with MSVC and Clang and use the linker of either toolchain to produce the final binary. Using the same compiler on every platform is convenient because you get the same tools (sanitizers, profilers), error messages, quality of generated code, bugs, etc.
 
 [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) is a cross-platform editor developed by Microsoft. VS Code is heavily customizable, depending on official or community-developed extensions for most of its functionality. You get the extensibility of something like Vim together with a graphical interface that comes close to full-blown IDEs. Language support in VS Code is generally implemented using [language servers](https://microsoft.github.io/language-server-protocol) that provide features like code completion, go to definition, renaming, etc. to the editor. For C/C++, a very popular language server is [clangd](https://clangd.llvm.org), which of course integrates seamlessly with Clang.
 
@@ -44,7 +44,7 @@
 
 ## Running
 1. Open the command palette and enter `CMake: Set Debug Target`
-2. Select `app-Demo-SLProject` to run the SLProject demo application
+2. Select `app-demo` to run the SLProject demo application
 3. Run the command `CMake: Debug` to build and launch the application
 
 ## How to...
