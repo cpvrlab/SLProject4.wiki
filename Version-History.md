@@ -1,6 +1,7 @@
 **Version 4.200**, 02-Jul-2024:
 * **New App Framework:** Complete renovation of the top-level application framework for more efficient and elegant multi-platform compilation.
   * See the [App Framework](https://cpvrlab.github.io/SLProject4/app-framework.html) page in the online documentation for an introduction.
+  * The asset loading and scene assembly are now done in parallel threads and allow the Emscripten version for the web to run in the main thread as it should. 
 
 **Version 4.103**, 10-Feb-2024:
 * **Old bug fix:** Thanks to the great effort of Marino von Wattenwyl we could fix an old hard bug within the PBR material shading on Android.  
