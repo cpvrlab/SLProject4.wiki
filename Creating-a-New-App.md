@@ -16,7 +16,7 @@ add_subdirectory(app_example)
 To create the CMake target for the app, paste the following snippet into `apps/app_example/CMakeLists.txt`:
 ```
 sl_add_app(
-    TARGET "app-Example"
+    TARGET "app-example"
     PLATFORMS "GLFW;EMSCRIPTEN"
     SOURCES "AppExample.cpp"
 )
@@ -52,27 +52,27 @@ Open a [Developer PowerShell](https://learn.microsoft.com/en-us/visualstudio/ide
 ```
 cmake -Bbuild .
 cmake --build build --target app-Example --config Debug --parallel
-.\build\Debug\app-Example-debug
+.\build\Debug\app-example-debug
 ```
 
 ### macOS and Linux 
 Open a terminal in the SLProject root directory and run the following commands:
 ```
 cmake -Bbuild -DCMAKE_BUILD_TYPE=Debug .
-cmake --build build --target app-Example --parallel
-./build/app-Example-debug
+cmake --build build --target app-example --parallel
+./build/app-example-debug
 ```
 
 ### For the Web 
 Read the [build page for Emscripten](https://github.com/cpvrlab/SLProject4/wiki/Build-for-the-web-with-Emscripten) on how to setup emscripten. After installation, open a terminal in the SLProject root directory, activate your Emscripten environment, and run the following commands:
 ```
 emcmake cmake -Bbuild-emscripten -DCMAKE_BUILD_TYPE=Debug .
-cmake --build build-emscripten --target app-Example --parallel
+cmake --build build-emscripten --target app-example --parallel
 ```
 
 For every app, SLProject generates a Python script that serves its content over HTTP. \
-Serving on Windows: `cd build-emscripten; python .\serve-app-Example.py` \
-Serving on macOS and Linux: `cd build-emscripten && python3 ./serve-app-Example.py`
+Serving on Windows: `cd build-emscripten; python .\serve-app-example.py` \
+Serving on macOS and Linux: `cd build-emscripten && python3 ./serve-app-example.py`
 
 To view your app, open a browser and go to http://localhost:8080.
 
@@ -274,14 +274,14 @@ sl_add_app(
 This is how the final CMake configuration for your example app should look like in order to run on Windows, macOS, Linux, Android, iOS, and the Web:
 ```
 sl_add_app(
-    TARGET "app-Example"
+    TARGET "app-example"
     PLATFORMS "GLFW;EMSCRIPTEN;ANDROID;IOS"
     SOURCES "AppExample.cpp"
 
     ANDROID_APP_DIR "${SL_PROJECT_ROOT}/apps/source/platforms/android/example_project/app"
 
     IOS_INFO_PLIST "${SL_PROJECT_ROOT}/apps/source/platforms/ios/example_project/plist.in"
-    IOS_DISPLAY_NAME "SL Example"
+    IOS_DISPLAY_NAME "app-example"
     IOS_COPYRIGHT "Copyright [Your Name]"
     IOS_ICON_NAME "AppIcon"
 
@@ -298,4 +298,4 @@ To actually build and run the app on your mobile device, follow the build guides
 
 ## Next Steps
 
-Now that you have created a basic example app, you can take a look at the [online documentation](https://cpvrlab.github.io/SLProject4/) or at the [demo application](https://github.com/cpvrlab/SLProject4/tree/main/apps/app_demo_slproject) to learn more.
+Now that you have created a basic example app, you can take a look at the [online documentation](https://cpvrlab.github.io/SLProject4/) or at the [demo application](https://github.com/cpvrlab/SLProject4/tree/main/apps/app_demo) to learn more.
