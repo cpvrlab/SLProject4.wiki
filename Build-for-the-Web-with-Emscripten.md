@@ -58,7 +58,7 @@ Not all scenes from app-Demo-SLProject can run in the browser because OpenGL 4.0
 5. Build the project with the `Debug-Emscripten` profile
 
 ## Running
-6. Run the server script:
+1. Run the server script:
     ```
     # On macOS and Linux:
     cd <SLProject>/cmake-build-emscripten-debug
@@ -69,4 +69,6 @@ Not all scenes from app-Demo-SLProject can run in the browser because OpenGL 4.0
     python serve-app-demo.py
     ```
 
-7. Open your browser and enter [http://localhost:8080](http://localhost:8080)
+2. Open your browser and enter [http://localhost:8080](http://localhost:8080)
+
+To run a different app than the demo app, use the server script with the name serve-<app name>.
